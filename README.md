@@ -1,6 +1,6 @@
 # Arun Negi — Cloud & Infrastructure Portfolio
 
-A responsive React + Vite portfolio built from the details in the supplied resume PDF. It uses a minimal professional visual style, soft scroll-reveal transitions, and a mobile-friendly layout.
+A responsive React + Vite portfolio built from the details in the supplied resume PDF. It uses a dark-first, infrastructure-inspired design (with a light theme toggle), a terminal-style hero, animated impact stats, a timeline for experience, request-flow diagrams for projects, soft scroll-reveal transitions, and a mobile-friendly layout.
 
 ## Included
 - Career summary and measurable impact highlights
